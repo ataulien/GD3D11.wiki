@@ -67,5 +67,12 @@ Falls das Problem dort nicht auftaucht, kann euch vlt. im [WOP Forum](https://fo
 
 Inaktiv: [BugPad](https://titanpad.com/uoe54x6JaZ)
 
+## Spenden
+
+Über eine Spende würde ich mich sehr freuen!
+<a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5XB2X2G6R76SS">
+![](https://www.paypalobjects.com/de_DE/DE/i/btn/btn_donateCC_LG.gif)
+</a>
+
 ## Ältere Versionen
-[Old Versions](https://github.com/degenerated1123/GD3D11/wiki/Old-Version)
+[Old Versions](https://github.com/degenerated1123/GD3D11/wiki/Old-Versions)
