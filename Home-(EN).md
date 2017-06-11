@@ -63,9 +63,9 @@ Unpack the file to ```system\GD3D11\textures\replacements\Normalmaps_xxx```. All
 
 ## Troubleshooting & Discussion
 
-Most of the time a problem is a known and sometimes a solution or a workaround exists. Thus please have a look here [FAQ](https://github.com/degenerated1123/GD3D11/wiki/FAQ-(DE))!  
+Most of the time a problem is a known and sometimes a solution or a workaround exists. Thus please have a look here **[FAQ](https://github.com/degenerated1123/GD3D11/wiki/FAQ-(DE))**!  
 
-If you can't find the problem there, you may find help in the [WOP Forum](https://forum.worldofplayers.de/forum/threads/1485121-D3D11-Renderer-f%C3%BCr-Gothic-2-%28alpha%29-20). It may look like its german only, but in fact it is not and you will be understood when writing in english. You are welcome to discuss, critisize and make improvment suggestions there! 
+If you can't find the problem there, you may find help in the **[WOP Forum](https://forum.worldofplayers.de/forum/threads/1485121-D3D11-Renderer-f%C3%BCr-Gothic-2-%28alpha%29-20)**. It may look like its german only, but in fact it is not and you will be understood when writing in english. You are welcome to discuss, critisize and make improvement suggestions there! 
 
 (Inactive: [BugPad](https://titanpad.com/uoe54x6JaZ))
 
@@ -78,3 +78,6 @@ I do wolcome donations!
 
 ## Older Versions
 [Old Versions](https://github.com/degenerated1123/GD3D11/wiki/Old-Versions)
+
+## Collaborate
+See https://github.com/degenerated1123/GD3D11/blob/master/README.md
