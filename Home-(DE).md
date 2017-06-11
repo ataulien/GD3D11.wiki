@@ -59,13 +59,13 @@ Eine Normalmap gehört immer zu einer bestimmten **Textur**! Wenn Texturen ohne 
 - Für L'Hiver: http://www.gothic-dx11.de/download/Normalmaps_LHiver.zip  
 Die Datei muss nach system\GD3D11\textures\replacements\Normalmaps_xxx entpackt werden. Alle .dds-Dateien müssen in diesem Ordner liegen, nicht in Unterordnern.  
 
-## Problembehebung & Diskusion
+## Problembehebung & Diskussion
 
-Oft sind auftretende Probleme bereits bekannt, und manchmal exitiert auch eine Lösung oder ein Workaround. Deshalb bitte hier [FAQ](https://github.com/degenerated1123/GD3D11/wiki/FAQ-(DE)) nachschauen!  
+Oft sind auftretende Probleme bereits bekannt, und manchmal exitiert auch eine Lösung oder ein Workaround. Deshalb bitte hier [FAQ](https://github.com/degenerated1123/GD3D11/wiki/FAQ-(DE)) nachlesen!  
 
-Falls das Problem dort nicht auftaucht, kann euch vlt. im [WOP Forum](https://forum.worldofplayers.de/forum/threads/1485121-D3D11-Renderer-f%C3%BCr-Gothic-2-%28alpha%29-20) geholfen werden. Im Forum kann auch gerne diskutiert werden, kritisiert werden sowie Verbesserungsvorschläge eingebracht werden.  
+Falls das Problem dort nicht auftaucht, kann euch evtl. im [WOP Forum](https://forum.worldofplayers.de/forum/threads/1485121-D3D11-Renderer-f%C3%BCr-Gothic-2-%28alpha%29-20) geholfen werden. Im Forum kann auch gerne diskutiert und kritisiert werden, Verbesserungsvorschläge sin willkommen! 
 
-Inaktiv: [BugPad](https://titanpad.com/uoe54x6JaZ)
+(Inaktiv: [BugPad](https://titanpad.com/uoe54x6JaZ))
 
 ## Spenden
 
