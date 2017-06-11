@@ -70,4 +70,4 @@ Falls das Problem dort nicht auftaucht, kann euch vlt. im [WOP Forum](https://fo
 Inaktiv: [BugPad](https://titanpad.com/uoe54x6JaZ)
 
 ## Ältere Versionen
-[Old Versions](https://github.com/degenerated1123/GD3D11/wiki/Old-Version) nachschauen!  
+[Old Versions](https://github.com/degenerated1123/GD3D11/wiki/Old-Version)
