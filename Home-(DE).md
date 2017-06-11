@@ -42,7 +42,7 @@ Diese Mod ist nicht l'Hiver und hat nichts mit l'Hiver zu tun, auch wenn sie oft
 
 ## Installation
 
-Es ist wichtig, dass ihr bei diesem Paket den Ordner auswählt, in dem ihr Gothic 2 installiert habt, wie z.B. "C:\Games\Gothic II". Es muss außerdem der **[Report-Patch (2.6 fix)](http://www.worldofgothic.de/dl/download_278.htm)** installiert sein! Wenn du möchtest, kannst du auch noch das [Systempack](http://forum.worldofplayers.de/forum/threads/1340357-Release-Gothic-%C2%BD-%C2%97-SystemPack-%28ENG-DEU%29) installieren.
+Es ist wichtig, dass ihr bei diesem Paket den Ordner auswählt, in dem ihr Gothic 2 installiert habt, wie z.B. "C:\Games\Gothic II". Es muss außerdem der **[Report-Patch (2.6 fix)](http://www.worldofgothic.de/dl/download_278.htm)** installiert sein! Wenn du möchtest, kannst du auch noch das **[Systempack](http://forum.worldofplayers.de/forum/threads/1340357-Release-Gothic-%C2%BD-%C2%97-SystemPack-%28ENG-DEU%29)** installieren.
 
 Reihenfolge: Report-Patch, [Optional: Systempack], Renderer
 
@@ -56,15 +56,18 @@ Die Mod besitzt einen integrierten Updater, der die Mod automatisch auf die aktu
 
 ## Normalmaps
 Eine Normalmap gehört immer zu einer bestimmten **Textur**! Wenn Texturen ohne Namensänderung austauscht werden (z.B. durch eine Textur-Mod), passen die Normalmaps nicht mehr! Normalmaps werden seit Version X16 automatisch heruntergeladen, und falls das nicht funktioniert, können sie manuell heruntergeladen werden:
-Für das Original-Spiels: http://www.gothic-dx11.de/download/Normalmaps_Original.zip  
-Für Vurts Graphics overhaul: http://www.gothic-dx11.de/download/replacements_vurt.zip
-Für L'Hiver: http://www.gothic-dx11.de/download/Normalmaps_LHiver.zip
-Die Datei muss nach system\GD3D11\textures\replacements\Normalmaps_xxx entpackt werden. Alle .dds-Dateien müssen in diesem Ordner liegen, nicht in Unterordnern.
+- Für das Original-Spiels: http://www.gothic-dx11.de/download/Normalmaps_Original.zip  
+- Für Vurts Graphics overhaul: http://www.gothic-dx11.de/download/replacements_vurt.zip  
+- Für L'Hiver: http://www.gothic-dx11.de/download/Normalmaps_LHiver.zip  
+Die Datei muss nach system\GD3D11\textures\replacements\Normalmaps_xxx entpackt werden. Alle .dds-Dateien müssen in diesem Ordner liegen, nicht in Unterordnern.  
 
 ## Problembehebung & Diskusion
 
-Oft sind auftretende Probleme bereits bekannt, und manchmal exitiert auch eine Lösung oder ein Workaround. Deshalb bitte hier [FAQ](https://github.com/degenerated1123/GD3D11/wiki/FAQ-(DE)) nachschauen!
+Oft sind auftretende Probleme bereits bekannt, und manchmal exitiert auch eine Lösung oder ein Workaround. Deshalb bitte hier [FAQ](https://github.com/degenerated1123/GD3D11/wiki/FAQ-(DE)) nachschauen!  
 
-Falls das Problem dort nicht auftaucht, kann euch vlt. im [WOP Forum](https://forum.worldofplayers.de/forum/threads/1485121-D3D11-Renderer-f%C3%BCr-Gothic-2-%28alpha%29-20) geholfen werden. Im Forum kann auch gerne diskutiert werden, kritisiert werden sowie Verbesserungsvorschläge eingebracht werden.
+Falls das Problem dort nicht auftaucht, kann euch vlt. im [WOP Forum](https://forum.worldofplayers.de/forum/threads/1485121-D3D11-Renderer-f%C3%BCr-Gothic-2-%28alpha%29-20) geholfen werden. Im Forum kann auch gerne diskutiert werden, kritisiert werden sowie Verbesserungsvorschläge eingebracht werden.  
 
 Inaktiv: [BugPad](https://titanpad.com/uoe54x6JaZ)
+
+## Ältere Versionen
+[Old Versions](https://github.com/degenerated1123/GD3D11/wiki/Old-Version) nachschauen!  
