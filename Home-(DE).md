@@ -64,16 +64,16 @@ Die Datei muss nach ```system\GD3D11\textures\replacements\Normalmaps_xxx``` ent
 
 Oft sind auftretende Probleme bereits bekannt, und manchmal exitiert auch eine Lösung oder ein Workaround. Deshalb bitte hier [FAQ](https://github.com/degenerated1123/GD3D11/wiki/FAQ-(DE)) nachlesen!  
 
-Falls das Problem dort nicht auftaucht, kann euch evtl. im [WOP Forum](https://forum.worldofplayers.de/forum/threads/1485121-D3D11-Renderer-f%C3%BCr-Gothic-2-%28alpha%29-20) geholfen werden. Im Forum kann auch gerne diskutiert und kritisiert werden, Verbesserungsvorschläge sin willkommen! 
+Falls das Problem dort nicht auftaucht, kann euch evtl. im [WOP Forum](https://forum.worldofplayers.de/forum/threads/1485121-D3D11-Renderer-f%C3%BCr-Gothic-2-%28alpha%29-20) geholfen werden. Im Forum kann auch gerne diskutiert und kritisiert werden, Verbesserungsvorschläge sind willkommen! 
 
 (Inaktiv: [BugPad](https://titanpad.com/uoe54x6JaZ))
 
-## Spenden
+## Spenden  
 
-I do wolcome donations!
+Über eine Spende würde ich mich sehr freuen!
 <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5XB2X2G6R76SS">
 ![](https://www.paypalobjects.com/de_DE/DE/i/btn/btn_donateCC_LG.gif)
 </a>
 
-## Older Versions
+## Ältere Versionen
 [Old Versions](https://github.com/degenerated1123/GD3D11/wiki/Old-Versions)
