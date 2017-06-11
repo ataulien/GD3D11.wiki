@@ -40,7 +40,7 @@ Diese Mod ist nicht l'Hiver und hat nichts mit l'Hiver zu tun, auch wenn sie oft
 
 ## Installation
 
-Es ist wichtig, dass ihr bei diesem Paket den Ordner auswählt, in dem ihr Gothic 2 installiert habt, wie z.B. "C:\Games\Gothic II". Es muss außerdem der **[Report-Patch (2.6 fix)](http://www.worldofgothic.de/dl/download_278.htm)** installiert sein! Wenn du möchtest, kannst du auch noch das **[Systempack](http://forum.worldofplayers.de/forum/threads/1340357-Release-Gothic-%C2%BD-%C2%97-SystemPack-%28ENG-DEU%29)** installieren.
+Es ist wichtig, dass ihr bei der Installation den Ordner auswählt, in dem ihr Gothic 2 installiert habt, wie z.B. "C:\Games\Gothic II". Es muss außerdem der **[Report-Patch (2.6 fix)](http://www.worldofgothic.de/dl/download_278.htm)** installiert sein! Wenn du möchtest, kannst du auch noch das **[Systempack](http://forum.worldofplayers.de/forum/threads/1340357-Release-Gothic-%C2%BD-%C2%97-SystemPack-%28ENG-DEU%29)** installieren.
 
 Reihenfolge: Report-Patch, [Optional: Systempack], Renderer
 
@@ -50,14 +50,15 @@ Einige Aufnahme-Anwendungen mögen das Direct2D-Overlay der Einstellungen nicht!
 ## Download (Gothic 2) Version X17.1
 Installer: http://www.gothic-dx11.de/download/XVersions/GD3D11-X17_1.exe  
 ZIP: http://www.gothic-dx11.de/download/XVersions/GD3D11_X17_1.zip  
-Die Mod besitzt einen integrierten Updater, der die Mod automatisch auf die aktuellste Version updaten kann.
+Diese Mod besitzt einen integrierten Updater, der die Mod automatisch auf die aktuellste Version updaten kann.
 
 ## Normalmaps
-Eine Normalmap gehört immer zu einer bestimmten **Textur**! Wenn Texturen ohne Namensänderung austauscht werden (z.B. durch eine Textur-Mod), passen die Normalmaps nicht mehr! Normalmaps werden seit Version X16 automatisch heruntergeladen, und falls das nicht funktioniert, können sie manuell heruntergeladen werden:
-- Für das Original-Spiels: http://www.gothic-dx11.de/download/Normalmaps_Original.zip  
+Eine Normalmap gehört immer zu einer bestimmten **Textur**! Wenn Texturen ohne Namensänderung austauscht werden (z.B. durch eine Textur-Mod), passen die Normalmaps nicht mehr! Normalmaps (für Gothic 2 und einige mods) werden seit Version X16 automatisch heruntergeladen, und falls das nicht funktioniert, können sie manuell heruntergeladen werden:
+- Für Gothic 2 DNDR (original): http://www.gothic-dx11.de/download/Normalmaps_Original.zip  
 - Für Vurts Graphics overhaul: http://www.gothic-dx11.de/download/replacements_vurt.zip  
 - Für L'Hiver: http://www.gothic-dx11.de/download/Normalmaps_LHiver.zip  
-Die Datei muss nach system\GD3D11\textures\replacements\Normalmaps_xxx entpackt werden. Alle .dds-Dateien müssen in diesem Ordner liegen, nicht in Unterordnern.  
+
+Die Datei muss nach ```system\GD3D11\textures\replacements\Normalmaps_xxx``` entpackt werden. Alle .dds-Dateien müssen in diesem Ordner liegen, nicht in Unterordnern.  
 
 ## Problembehebung & Diskussion
 
@@ -69,10 +70,10 @@ Falls das Problem dort nicht auftaucht, kann euch evtl. im [WOP Forum](https://f
 
 ## Spenden
 
-Über eine Spende würde ich mich sehr freuen!
+I do wolcome donations!
 <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=5XB2X2G6R76SS">
 ![](https://www.paypalobjects.com/de_DE/DE/i/btn/btn_donateCC_LG.gif)
 </a>
 
-## Ältere Versionen
+## Older Versions
 [Old Versions](https://github.com/degenerated1123/GD3D11/wiki/Old-Versions)
