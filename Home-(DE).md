@@ -24,7 +24,7 @@ Features:
  - Eigenes GUI-Framework auf Basis von Direct2D
  - Updater, um stehts die neueste Version zu haben
   
-=> [https://github.com/degenerated1123/GD3D11/wiki/Screenshots](Screenshots)  
+=> [Screenshots](https://github.com/degenerated1123/GD3D11/wiki/Screenshots)  
   
 Deutsches Vorstellungs-Video von RespawnIn:  [youtube](https://www.youtube.com/watch?v=Ctuhg8ym-Hk)  
 Deutsches Installationstutorial für D3D11 + L'Hiver von Respawn In:  [youtube](https://www.youtube.com/watch?v=BdTcofHsINQ  )
