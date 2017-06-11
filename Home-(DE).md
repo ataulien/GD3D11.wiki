@@ -1,6 +1,6 @@
 ![Logo](http://www.gothic-dx11.de/screenshots/f6bs-6h-705f.png)
 
-English => [Home (EN)](https://github.com/degenerated1123/GD3D11/wiki/Home-(EN))
+**English => [Home (EN)](https://github.com/degenerated1123/GD3D11/wiki/Home-(EN))**
 
 ## Einleitung
 Das Ziel dieser Mod ist es, sowohl Gothic 2 als auch Gothic 1 auf den heutigen Stand der Technik zu bringen. Durch eine eigene Implementation der DirectDraw-API und (hauptsächlich) durch das Abfangen und Modifizieren der internen Engine-Aufrufe vom Spiel selbst war es mir nun möglich, den kompletten originalen Renderpfad auszuschließen und durch einen neuen zu ersetzen.
@@ -30,8 +30,6 @@ Deutsches Vorstellungs-Video von RespawnIn:  [youtube](https://www.youtube.com/w
 Deutsches Installationstutorial für D3D11 + L'Hiver von Respawn In:  [youtube](https://www.youtube.com/watch?v=BdTcofHsINQ  )
   
 Viele Bilder von Jurigag (L'Hiver + D3D11): [Imageshack](https://imageshack.us/a/VDHz/1)
-  
- ----  
 
 **Achtung:**  
 Diese Mod ist nicht l'Hiver und hat nichts mit l'Hiver zu tun, auch wenn sie oft in Verbindung mit l'Hiver genannt und benutzt wird!  
