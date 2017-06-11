@@ -62,9 +62,9 @@ Die Datei muss nach ```system\GD3D11\textures\replacements\Normalmaps_xxx``` ent
 
 ## Problembehebung & Diskussion
 
-Oft sind auftretende Probleme bereits bekannt, und manchmal exitiert auch eine Lösung oder ein Workaround. Deshalb bitte hier [FAQ](https://github.com/degenerated1123/GD3D11/wiki/FAQ-(DE)) nachlesen!  
+Oft sind auftretende Probleme bereits bekannt, und manchmal exitiert auch eine Lösung oder ein Workaround. Deshalb bitte hier **[FAQ](https://github.com/degenerated1123/GD3D11/wiki/FAQ-(DE))** nachlesen!  
 
-Falls das Problem dort nicht auftaucht, kann euch evtl. im [WOP Forum](https://forum.worldofplayers.de/forum/threads/1485121-D3D11-Renderer-f%C3%BCr-Gothic-2-%28alpha%29-20) geholfen werden. Im Forum kann auch gerne diskutiert und kritisiert werden, Verbesserungsvorschläge sind willkommen! 
+Falls das Problem dort nicht auftaucht, kann euch evtl. im **[WOP Forum](https://forum.worldofplayers.de/forum/threads/1485121-D3D11-Renderer-f%C3%BCr-Gothic-2-%28alpha%29-20)** geholfen werden. Im Forum kann auch gerne diskutiert und kritisiert werden, Verbesserungsvorschläge sind willkommen! 
 
 (Inaktiv: [BugPad](https://titanpad.com/uoe54x6JaZ))
 
@@ -76,4 +76,7 @@ Falls das Problem dort nicht auftaucht, kann euch evtl. im [WOP Forum](https://f
 </a>
 
 ## Ältere Versionen
-[Old Versions](https://github.com/degenerated1123/GD3D11/wiki/Old-Versions)
+Siehe: [Old Versions](https://github.com/degenerated1123/GD3D11/wiki/Old-Versions)
+
+## Mitarbeit
+Siehe: https://github.com/degenerated1123/GD3D11/blob/master/README.md
